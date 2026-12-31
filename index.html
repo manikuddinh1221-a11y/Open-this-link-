@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Year Surprise - Manik 💖</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #16002b, #4b006e, #12002b);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 480px;
+    text-align: center;
+    background: rgba(255,255,255,0.09);
+    border: 1px solid rgba(255,255,255,0.2);
+    padding: 30px 22px;
+    border-radius: 22px;
+    box-shadow: 0 10px 40px #0005;
+    animation: fade 0.5s ease;
+}
+
+h1 {
+    color: #ffb8e8;
+    margin-bottom: 18px;
+}
+
+p {
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+button {
+    background: linear-gradient(45deg, #ff299c, #a500ff);
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 30px;
+    margin: 7px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0 15px #ff55c8;
+}
+
+input {
+    width: 90%;
+    padding: 14px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    margin: 15px 0;
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}
+
+.caption {
+    text-align: left;
+    line-height: 1.9;
+    font-size: 15px;
+    white-space: pre-line;
+}
+
+.heart {
+    font-size: 35px;
+    animation: beat 1s infinite;
+}
+
+@keyframes beat {
+    50% { transform: scale(1.2); }
+}
+
+@keyframes fade {
+    from {opacity: 0; transform: translateY(15px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- STEP 1 -->
+<div id="step1">
+    <div class="heart">💖</div>
+    <h1>Hello There! 👋</h1>
+    <p>What are you to Manik?</p>
+
+    <button onclick="relation('Friend')">Friends 👫</button>
+    <button onclick="relation('Cousin')">Cousin ❤️</button>
+    <button onclick="relation('Sister')">Sister 👧</button>
+    <button onclick="relation('Brother')">Brother 👦</button>
+</div>
+
+<!-- STEP 2 -->
+<div id="step2" class="hidden">
+    <h1>Nice to Meet You! 💕</h1>
+    <p>What is your name?</p>
+    <input type="text" id="username" placeholder="Enter your name..." maxlength="40">
+    <br>
+    <button onclick="nextStep()">Continue ➜</button>
+</div>
+
+<!-- STEP 3 -->
+<div id="step3" class="hidden">
+    <div class="heart">🥰</div>
+    <h1 id="welcome"></h1>
+    <p>I'm so happy to see you here!</p>
+    <p>Are you ready for something special? ✨</p>
+    <button onclick="showSurprise()">Let's Go ❤️</button>
+</div>
+
+<!-- STEP 4 -->
+<div id="step4" class="hidden">
+    <div class="heart">🎁</div>
+    <h1>A Little Surprise For You!</h1>
+    <p>I have a special New Year message for you. 💖</p>
+    <p>Do you want to see it?</p>
+    <button onclick="showMessage()">YES! 😍</button>
+    <button onclick="notNow()">NO 🙈</button>
+</div>
+
+<!-- STEP 5 -->
+<div id="step5" class="hidden">
+    <h1>🎉❤️ Happy New Year 2027 ❤️🎉</h1>
+
+    <div class="caption">
+নতুন বছরের নতুন সূচনায় সবাইকে জানাই আন্তরিক শুভেচ্ছা ও ভালোবাসা। দেখতে দেখতে আরও একটি বছর পেরিয়ে আমরা পা রাখলাম নতুন একটি বছরে। পুরোনো বছরের হাজারো স্মৃতি, হাসি-কান্না, পাওয়া-না পাওয়া, ভুল-ত্রুটি সবকিছু পেছনে ফেলে নতুন বছর শুরু হোক নতুন আশা, নতুন স্বপ্ন এবং নতুন সম্ভাবনা নিয়ে। 🌸✨
+
+জীবনে চলার পথে অনেক মানুষের সঙ্গে পরিচয় হয়, কেউ বন্ধু হয়ে পাশে থাকে, কেউ আত্মীয়তার বন্ধনে জড়িয়ে থাকে, আবার কেউ অল্প সময়ের পরিচয়েও মনের মধ্যে বিশেষ জায়গা করে নেয়। আমার জীবনে থাকা সকল বন্ধু, আত্মীয়, পরিচিত-অপরিচিত এবং শুভাকাঙ্ক্ষীদের জানাই নতুন বছরের অনেক অনেক শুভেচ্ছা ও ভালোবাসা। ❤️
+
+হয়তো গত বছরে কারও মনে অজান্তে কষ্ট দিয়েছি, কারও সঙ্গে ভুল বোঝাবুঝি হয়েছে, কারও খোঁজ নেওয়া হয়নি কিংবা অনেকের সঙ্গে যোগাযোগ কমে গেছে। সবার কাছে আন্তরিকভাবে ক্ষমাপ্রার্থী। আশা করি, নতুন বছরে সব অভিমান, অভিযোগ ও ভুল বোঝাবুঝি দূর হয়ে সম্পর্কগুলো আরও সুন্দর ও মজবুত হবে। 🥰
+
+নতুন বছর সবার জীবনে বয়ে আনুক অফুরন্ত সুখ, শান্তি, সুস্বাস্থ্য, সাফল্য ও সমৃদ্ধি। যাদের মনে কষ্ট আছে, তাদের জীবনে আসুক প্রশান্তি। যারা স্বপ্ন পূরণের অপেক্ষায় আছেন, তাদের স্বপ্নগুলো বাস্তবে রূপ নিক। যারা কঠিন সময় পার করছেন, তাদের জীবনে ফিরে আসুক সুন্দর দিন। মহান আল্লাহ সবার মনের নেক আশা পূরণ করুন এবং সবাইকে সুস্থ ও নিরাপদ রাখুন। 🤲
+
+নতুন বছরে কারও জীবনে যেন দুঃখের অন্ধকার না থাকে, প্রতিটি দিন কাটুক হাসি, আনন্দ ও ভালোবাসায়। সবার পরিবারে নেমে আসুক শান্তি ও বরকত।
+
+সবাই ভালো থাকুন, সুস্থ থাকুন, নিজের মানুষগুলোকে ভালোবাসুন এবং জীবনটাকে সুন্দর করে তুলুন।
+
+সবাইকে আবারও জানাই ইংরেজি নববর্ষের প্রাণঢালা শুভেচ্ছা ও অভিনন্দন। ❤️
+
+🥳🎊 HAPPY NEW YEAR 2027 🎊🥳
+
+নতুন বছর হোক সবার জন্য সুন্দর, আনন্দময় ও স্মরণীয়! ❤️
+    </div>
+
+    <br>
+    <div class="heart">💖</div>
+    <h2>With Love,</h2>
+    <h1>Manik 💖</h1>
+    <p>Stay Happy, Stay Blessed! 🥰</p>
+</div>
+
+</div>
+
+<script>
+let selectedRelation = "";
+
+function relation(value) {
+    selectedRelation = value;
+    changeStep("step1", "step2");
+}
+
+function nextStep() {
+    let name = document.getElementById("username").value.trim();
+
+    if (name === "") {
+        alert("Please enter your name!");
+        return;
+    }
+
+    document.getElementById("welcome").innerText =
+        "Welcome, " + name + " 💖";
+
+    changeStep("step2", "step3");
+}
+
+function showSurprise() {
+    changeStep("step3", "step4");
+}
+
+function showMessage() {
+    changeStep("step4", "step5");
+    window.scrollTo({top: 0, behavior: "smooth"});
+}
+
+function notNow() {
+    alert("No problem! Your surprise will be waiting for you. ❤️");
+}
+
+function changeStep(oldStep, newStep) {
+    document.getElementById(oldStep).classList.add("hidden");
+    document.getElementById(newStep).classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
